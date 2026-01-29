@@ -2,6 +2,6 @@
 using namespace std;
 
 int main() {
-    cout << "Hello GitHub! First push successful." << endl;
+    cout << "Git + VS CODE +GitLens working"<< endl;
     return 0;
 }
